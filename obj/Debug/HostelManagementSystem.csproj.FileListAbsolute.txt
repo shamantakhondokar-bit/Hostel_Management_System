@@ -1,0 +1,11 @@
+C:\Users\sabbi\source\repos\C# all code\HostelManagementSystem\HostelManagementSystem\bin\Debug\HostelManagementSystem.exe.config
+C:\Users\sabbi\source\repos\C# all code\HostelManagementSystem\HostelManagementSystem\bin\Debug\HostelManagementSystem.exe
+C:\Users\sabbi\source\repos\C# all code\HostelManagementSystem\HostelManagementSystem\bin\Debug\HostelManagementSystem.pdb
+C:\Users\sabbi\source\repos\C# all code\HostelManagementSystem\HostelManagementSystem\obj\Debug\HostelManagementSystem.csproj.AssemblyReference.cache
+C:\Users\sabbi\source\repos\C# all code\HostelManagementSystem\HostelManagementSystem\obj\Debug\HostelManagementSystem.Form1.resources
+C:\Users\sabbi\source\repos\C# all code\HostelManagementSystem\HostelManagementSystem\obj\Debug\HostelManagementSystem.Properties.Resources.resources
+C:\Users\sabbi\source\repos\C# all code\HostelManagementSystem\HostelManagementSystem\obj\Debug\HostelManagementSystem.csproj.GenerateResource.cache
+C:\Users\sabbi\source\repos\C# all code\HostelManagementSystem\HostelManagementSystem\obj\Debug\HostelManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\sabbi\source\repos\C# all code\HostelManagementSystem\HostelManagementSystem\obj\Debug\HostelManagementSystem.exe
+C:\Users\sabbi\source\repos\C# all code\HostelManagementSystem\HostelManagementSystem\obj\Debug\HostelManagementSystem.pdb
+C:\Users\sabbi\source\repos\C# all code\HostelManagementSystem\HostelManagementSystem\obj\Debug\HostelManagementSystem.Form2.resources
